@@ -78,6 +78,6 @@ classDiagram
 
 ## Divisão de trabalho e limitações
 
-- **Integrante 1:** `[Nome]` — Controlador C++, políticas Strategy e testes C++.
-- **Integrante 2:** `[Nome]` — Supervisório Streamlit, Repository SQLite, testes Python e README.
+- **Integrante 1:** `Luiz Igor Dias` 
+- **Integrante 2:** `Gustavo Rezende` 
 - **Limitações:** snapshots locais podem perder ciclos se o consumidor rodar mais devagar que a planta; extensão opcional TCP não implementada.
